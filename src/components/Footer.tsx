@@ -212,6 +212,8 @@ export function Footer({ className }: { className?: string }) {
                         width={item.asset.width}
                         height={item.asset.height}
                         alt=""
+                        loading="lazy"
+                        decoding="async"
                         className="relative h-0 flex-shrink flex-grow object-contain mix-blend-multiply"
                       />
                     </div>

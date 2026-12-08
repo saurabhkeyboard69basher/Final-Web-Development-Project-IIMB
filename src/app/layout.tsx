@@ -6,6 +6,7 @@ import { NavBar } from "@/components/NavBar";
 import { PageTransition } from "@/components/PageTransition";
 import { Footer } from "@/components/Footer";
 import { HuftPortal } from "@/components/huft/HuftPortal";
+import { assetUrl } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Home — End Speciesism",
@@ -24,10 +25,10 @@ export default function RootLayout({
     >
       <head>
         <link rel="stylesheet" href="https://use.typekit.net/yuh6oyj.css" />
-        <link rel="stylesheet" href="/pace.css" />
+        <link rel="stylesheet" href={assetUrl("/pace.css")} />
       </head>
       <body className="bg-bg-1 font-sans text-base text-fg-1 [scrollbar-gutter:stable]">
-        <Script src="/pace.min.js" strategy="afterInteractive" />
+        <Script src={assetUrl("/pace.min.js")} strategy="lazyOnload" />
         <LenisPageRoot>
           <NavBar className="!fixed left-0 top-0 w-full" />
           <main className="relative z-10">

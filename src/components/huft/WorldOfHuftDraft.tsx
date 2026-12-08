@@ -308,6 +308,8 @@ function ShelfThumbButton({
         <img
           src={assetUrl(item.image)}
           alt={item.shortTitle}
+          loading="lazy"
+          decoding="async"
           className="h-full w-full object-contain transition-transform duration-300 group-hover:-rotate-3 group-hover:scale-110"
         />
       </div>
