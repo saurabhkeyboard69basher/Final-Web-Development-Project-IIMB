@@ -4,8 +4,10 @@ export interface MediaAsset {
   height: number;
 }
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 const m = (filename: string, width: number, height: number): MediaAsset => ({
-  src: `/media/${filename}`,
+  src: `${BASE_PATH}/media/${filename}`,
   width,
   height,
 });

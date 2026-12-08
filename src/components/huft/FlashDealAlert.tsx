@@ -15,6 +15,7 @@ import {
 } from "@/components/base-ui/avatar";
 import { Progress } from "@/components/base-ui/progress";
 import { Button } from "@/components/base-ui/button";
+import { assetUrl } from "@/lib/utils";
 
 export interface HuftDealItem {
   id: string;
@@ -124,7 +125,7 @@ export function FlashDealAlert() {
 
             <Avatar className="rounded-full">
               <AvatarImage
-                src="/huft/huft-logo.png"
+                src={assetUrl("/huft/huft-logo.png")}
                 alt="HUFT"
                 className="rounded-full"
               />

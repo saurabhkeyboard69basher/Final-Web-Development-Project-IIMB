@@ -30,7 +30,7 @@ import {
 import { HuftDelhiRouteSection } from "./HuftDelhiRouteSection";
 import { HUFT_LIVE_DEALS } from "./FlashDealAlert";
 import { Button } from "@/components/base-ui/button";
-import { cn } from "@/lib/utils";
+import { assetUrl, cn } from "@/lib/utils";
 
 /** Sweeping organic wave divider inspired by RoyalBev's crimson transitions */
 function WaveDivider({
@@ -249,7 +249,7 @@ function SpotlightProductStage({
           style={{ transform: "translateZ(26px)" }}
         >
           <img
-            src={product.image}
+            src={assetUrl(product.image)}
             alt={product.title}
             className="h-full w-full object-contain p-3 transition-transform duration-500 ease-out group-hover:scale-105"
           />
@@ -306,7 +306,7 @@ function ShelfThumbButton({
       )}
       <div className="h-12 w-12 shrink-0 overflow-hidden rounded-md bg-white p-1">
         <img
-          src={item.image}
+          src={assetUrl(item.image)}
           alt={item.shortTitle}
           className="h-full w-full object-contain transition-transform duration-300 group-hover:-rotate-3 group-hover:scale-110"
         />
@@ -924,7 +924,7 @@ export function WorldOfHuftDraft() {
 
               <div className="flex items-center justify-center bg-white p-8">
                 <img
-                  src={quickViewProduct.image}
+                  src={assetUrl(quickViewProduct.image)}
                   alt={quickViewProduct.title}
                   className="max-h-[300px] w-full object-contain"
                 />

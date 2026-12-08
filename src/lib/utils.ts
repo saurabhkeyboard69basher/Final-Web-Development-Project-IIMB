@@ -5,6 +5,13 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+export function assetUrl(path: string): string {
+  if (!path.startsWith("/")) return path;
+  return `${BASE_PATH}${path}`;
+}
+
 export function lerp(t: number, a: number, b: number): number {
   return a + (b - a) * t;
 }

@@ -5,7 +5,7 @@ import useEmblaCarousel from "embla-carousel-react";
 import { Paper } from "@/components/Paper";
 import { SpikeyOutline } from "@/components/SpikeyOutline";
 import { ASSETS, type MediaAsset } from "@/lib/assets";
-import { cn } from "@/lib/utils";
+import { assetUrl, cn } from "@/lib/utils";
 
 function QuoteSlide({
   quote,
@@ -167,14 +167,14 @@ export default function MoralityPage() {
                 }
               >
                 <img
-                  src="/media/india-sketch-map.jpg"
+                  src={assetUrl("/media/india-sketch-map.jpg")}
                   width={1024}
                   height={1024}
                   alt="Sketch map of India"
                   className="relative h-auto opacity-20 mix-blend-darken"
                 />
                 <img
-                  src="/media/india-sketch-map.jpg"
+                  src={assetUrl("/media/india-sketch-map.jpg")}
                   width={1024}
                   height={1024}
                   alt="Sketch map of India"

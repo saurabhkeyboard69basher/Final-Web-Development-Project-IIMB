@@ -15,7 +15,7 @@ import {
 } from "@/components/ui/map";
 import { MapPin } from "lucide-react";
 import { Button } from "@/components/base-ui/button";
-import { cn } from "@/lib/utils";
+import { assetUrl, cn } from "@/lib/utils";
 
 const DELHI_STORE = {
   name: "HUFT Flagship · Select Citywalk",
@@ -425,7 +425,7 @@ export function HuftDelhiRouteSection() {
 
             {/* Full Official India Boundary (including complete Jammu & Kashmir and Ladakh) */}
             <MapGeoJSON
-              data="/huft/india-full-boundary.geojson"
+              data={assetUrl("/huft/india-full-boundary.geojson")}
               fillPaint={{ "fill-color": "#B91C32", "fill-opacity": 0.07 }}
               linePaint={{
                 "line-color": "#EAE8E1",

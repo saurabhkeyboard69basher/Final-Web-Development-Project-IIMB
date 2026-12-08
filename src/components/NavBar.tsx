@@ -3,7 +3,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ASSETS } from "@/lib/assets";
-import { cn } from "@/lib/utils";
+import { assetUrl, cn } from "@/lib/utils";
 import { useScrollDir, useScrollY } from "@/lib/hooks";
 import { NavLinks } from "./NavLinks";
 import { CtaCards } from "./CtaCards";
@@ -14,7 +14,7 @@ function BrandTitle({ className }: { className?: string }) {
     <div className={cn("flex items-center gap-3", className)}>
       <span className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-white/80 bg-white p-1.5 shadow-lg md:h-14 md:w-14">
         <img
-          src="/huft/huft-logo.png"
+          src={assetUrl("/huft/huft-logo.png")}
           alt="Heads Up For Tails"
           className="h-full w-full object-contain"
         />
