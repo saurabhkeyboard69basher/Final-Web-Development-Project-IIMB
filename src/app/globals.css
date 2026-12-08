@@ -1,0 +1,238 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Gurajada";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/media/c0391a71779b8577-s.woff2) format("woff2");
+  unicode-range: u+0951-0952, u+0964-0965, u+0c00-0c7f, u+1cda, u+1cf2, u+200c-200d, u+25cc;
+}
+
+@font-face {
+  font-family: "Gurajada";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/media/11ae2086f53f8295-s.p.woff2) format("woff2");
+  unicode-range: u+00??, u+0131, u+0152-0153, u+02bb-02bc, u+02c6, u+02da, u+02dc, u+0304, u+0308, u+0329, u+2000-206f, u+2074, u+20ac, u+2122, u+2191, u+2193, u+2212, u+2215, u+feff, u+fffd;
+}
+
+@font-face {
+  font-family: "Gurajada Fallback";
+  src: local("Times New Roman");
+  ascent-override: 177.6%;
+  descent-override: 111.17%;
+  line-gap-override: 0%;
+  size-adjust: 68.09%;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/media/8a2087b8c2d99150-s.woff2) format("woff2");
+  unicode-range: u+0102-0103, u+0110-0111, u+0128-0129, u+0168-0169, u+01a0-01a1, u+01af-01b0, u+0300-0301, u+0303-0304, u+0308-0309, u+0323, u+0329, u+1ea0-1ef9, u+20ab;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/media/a428f5fd48328375-s.woff2) format("woff2");
+  unicode-range: u+0100-02af, u+0304, u+0308, u+0329, u+1e00-1e9f, u+1ef2-1eff, u+2020, u+20a0-20ab, u+20ad-20c0, u+2113, u+2c60-2c7f, u+a720-a7ff;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/media/0cf0e55cc0ef3777-s.p.woff2) format("woff2");
+  unicode-range: u+00??, u+0131, u+0152-0153, u+02bb-02bc, u+02c6, u+02da, u+02dc, u+0304, u+0308, u+0329, u+2000-206f, u+2074, u+20ac, u+2122, u+2191, u+2193, u+2212, u+2215, u+feff, u+fffd;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/media/6b34195113eedf8f-s.woff2) format("woff2");
+  unicode-range: u+0102-0103, u+0110-0111, u+0128-0129, u+0168-0169, u+01a0-01a1, u+01af-01b0, u+0300-0301, u+0303-0304, u+0308-0309, u+0323, u+0329, u+1ea0-1ef9, u+20ab;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/media/f93ec3e02f92692c-s.woff2) format("woff2");
+  unicode-range: u+0100-02af, u+0304, u+0308, u+0329, u+1e00-1e9f, u+1ef2-1eff, u+2020, u+20a0-20ab, u+20ad-20c0, u+2113, u+2c60-2c7f, u+a720-a7ff;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/media/87efa1b92b3900d1-s.p.woff2) format("woff2");
+  unicode-range: u+00??, u+0131, u+0152-0153, u+02bb-02bc, u+02c6, u+02da, u+02dc, u+0304, u+0308, u+0329, u+2000-206f, u+2074, u+20ac, u+2122, u+2191, u+2193, u+2212, u+2215, u+feff, u+fffd;
+}
+
+@font-face {
+  font-family: "Space Mono Fallback";
+  src: local("Arial");
+  ascent-override: 81.58%;
+  descent-override: 26.3%;
+  line-gap-override: 0%;
+  size-adjust: 137.28%;
+}
+
+:root {
+  --lvw: 1vw;
+  --lvh: 1vh;
+  --dv: 1v;
+  --lv: 1v;
+  --sv: 1v;
+  --spacing-dyn: 3.5rem;
+}
+
+@supports (width: 1lvw) {
+  :root {
+    --lvw: 1lvw;
+    --lvh: 1lvh;
+    --dv: 1dv;
+    --lv: 1lv;
+    --sv: 1sv;
+  }
+}
+
+:root {
+  --font-gurajada: "Gurajada", "Gurajada Fallback";
+  --font-space-mono: "Space Mono", "Space Mono Fallback";
+  --font-display: var(--font-poster-cut-neue), sans-serif;
+  --font-sans: var(--font-gurajada), sans-serif;
+  --font-mono: var(--font-space-mono), monospace;
+  --radius: 20px;
+  --padding: clamp(1rem, 5vw, 2rem);
+  --gap: max(1rem, calc(var(--padding) / 2));
+  --max-width-container: 1440px;
+  --width-container: min(var(--max-width-container), 100%);
+  --padding-container: max(
+    var(--padding),
+    calc((100 * var(--lvw) - var(--max-width-container)) / 2)
+  );
+  --bg-1: 115 7% 100%;
+  --bg-2: 115 7% 68%;
+  --bg-3: 115 7% 50%;
+  --accent-1: 28 93% 55%;
+  --accent-2: 28 93% 42%;
+  --accent-3: 28 93% 32%;
+  --fg-1: 115 7% 11%;
+  --fg-2: 115 7% 41%;
+  --fg-3: 115 7% 60%;
+  --overlay: 0 0% 0%;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+::-webkit-scrollbar {
+  height: 4px;
+  width: 4px;
+}
+
+::-webkit-scrollbar,
+::-webkit-scrollbar-track {
+  background: hsl(var(--bg-1));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--accent-1));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--accent-2));
+}
+
+.h1 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  font-synthesis: none;
+  letter-spacing: -0.02em;
+  line-height: 0.85;
+  text-transform: uppercase;
+}
+
+.h2 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: -0.01em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.h3 {
+  font-family: var(--font-sans);
+  font-size: clamp(3rem, 4vw, 4rem);
+  font-synthesis: none;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 0.7;
+}
+
+.h4 {
+  font-family: var(--font-sans);
+  font-size: 2rem;
+  font-synthesis: none;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  line-height: 0.7;
+}
+
+.h5 {
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  font-synthesis: none;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 0.7;
+}
+
+.h6 {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-synthesis: none;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 0.7;
+}
+
+@layer base {
+  .maplibregl-popup-content {
+    @apply bg-transparent! shadow-none! p-0! rounded-none!;
+  }
+  .maplibregl-popup-tip {
+    @apply hidden!;
+  }
+  .maplibregl-ctrl-attrib {
+    @apply bg-background! text-muted-foreground! border-border! rounded-md! border! shadow-sm!;
+  }
+  .maplibregl-ctrl-attrib a {
+    @apply text-muted-foreground!;
+  }
+  .maplibregl-ctrl-attrib a:hover {
+    @apply text-foreground!;
+  }
+  .maplibregl-ctrl-attrib-button {
+    @apply bg-transparent! dark:invert;
+  }
+}
